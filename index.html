@@ -218,6 +218,19 @@ gtag('config', 'G-9F7DZ2CWCX');
             50% { transform: scale(1.05); opacity: 0.8; }
         }
 
+
+        /* PRIČE S POLJA */
+        .stories-home { padding: 80px 24px; background: var(--gray-light); }
+        .stories-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+        .story-card { display: flex; flex-direction: column; gap: 12px; background: var(--white); border-radius: 16px; padding: 28px; text-decoration: none; color: inherit; box-shadow: 0 2px 10px rgba(0,0,0,0.06); transition: all 0.3s; }
+        .story-card:hover { transform: translateY(-4px); box-shadow: 0 8px 30px rgba(0,0,0,0.12); }
+        .story-card .story-tag { align-self: flex-start; background: var(--green-pale); color: var(--green-dark); font-size: 0.78rem; font-weight: 600; padding: 4px 12px; border-radius: 50px; }
+        .story-card h3 { font-size: 1.15rem; line-height: 1.35; color: var(--dark); }
+        .story-card p { color: var(--gray); font-size: 0.95rem; line-height: 1.55; flex: 1; }
+        .story-card .story-more { color: var(--green-main); font-weight: 600; font-size: 0.95rem; }
+        .stories-cta { text-align: center; margin-top: 40px; }
+        @media (max-width: 900px) { .stories-grid { grid-template-columns: 1fr; } }
+
         /* YOUTUBE VIDEOS */
         .videos {
             padding: 80px 24px;
@@ -554,6 +567,7 @@ gtag('config', 'G-9F7DZ2CWCX');
 
                 <div class="hero-buttons">
                     <a href="/app" class="btn-primary">🚀 Otvori aplikaciju</a>
+                    <a href="/price/" class="btn-secondary">📖 Priče</a>
                     <a href="/game" class="btn-secondary">🎮 Igre</a>
                 </div>
             </div>
@@ -586,6 +600,44 @@ gtag('config', 'G-9F7DZ2CWCX');
             </div>
         </div>
     </section>
+
+    <!-- PRIČE S POLJA -->
+    <section class="stories-home" id="price">
+        <div class="section-header">
+            <span class="section-tag">📖 Priče s polja</span>
+            <h2>Priče o stvarnim problemima</h2>
+            <p>Divljač, poticaji, mlijeko, obrada tla i službene brojke. Likovi su izmišljeni, ali sve ostalo nije. Mnoge priče nastale su iz vaših komentara.</p>
+        </div>
+        <div class="stories-grid" id="storiesGrid">
+            <a class="story-card" href="/price/josip-i-ivan-usitnjene-parcele/">
+                <span class="story-tag">Zemljište</span>
+                <h3>Josip i Ivan: isti hektari, druga računica</h3>
+                <p>„Imamo isto zemlje. On ima pet parcela, ja sto pedeset. Pa kako da ja budem konkurentan?“</p>
+                <span class="story-more">Pročitaj priču →</span>
+            </a>
+            <a class="story-card" href="/price/meso-sluzbene-brojke/">
+                <span class="story-tag">Tržište i brojke</span>
+                <h3>Gotovo svaki drugi odrezak svinjetine nije naš: što kažu službene brojke o mesu? 🐖🐄</h3>
+                <p>Nakon mlijeka i žitarica pogledali smo i službene podatke Ministarstva poljoprivrede o stoci i mesu. Ova slika možda je i najteža od sve tri.</p>
+                <span class="story-more">Pročitaj priču →</span>
+            </a>
+            <a class="story-card" href="/price/zitarice-sluzbene-brojke/">
+                <span class="story-tag">Tržište i brojke</span>
+                <h3>Pšenica jeftinija, soja skuplja, a brašno uvozimo: što kažu službene brojke o žitaricama? 🌾</h3>
+                <p>Nakon mlijeka pogledali smo i službene podatke Ministarstva poljoprivrede o žitaricama i uljaricama. Kod mlijeka smo veliki uvoznici, a kod žitarica je priča…</p>
+                <span class="story-more">Pročitaj priču →</span>
+            </a>
+        </div>
+        <div class="stories-cta">
+            <a href="/price/" class="btn-primary">📖 Sve priče</a>
+        </div>
+    </section>
+    <script>
+    fetch('/price/stories.json').then(r=>r.json()).then(list=>{
+        const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+        document.getElementById('storiesGrid').innerHTML=list.slice(0,3).map(x=>`<a class="story-card" href="/price/${x.slug}/"><span class="story-tag">${esc(x.cat)}</span><h3>${esc(x.title)}</h3><p>${esc(x.desc)}</p><span class="story-more">Pročitaj priču →</span></a>`).join('');
+    }).catch(()=>{});
+    </script>
 
     <!-- YOUTUBE VIDEOS -->
     <section class="videos" id="videos">

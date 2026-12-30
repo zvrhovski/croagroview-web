@@ -1,0 +1,107 @@
+[
+ {
+  "slug": "josip-i-ivan-usitnjene-parcele",
+  "title": "Josip i Ivan: isti hektari, druga računica",
+  "desc": "„Imamo isto zemlje. On ima pet parcela, ja sto pedeset. Pa kako da ja budem konkurentan?“",
+  "cat": "Zemljište",
+  "date": "prosinac 2026."
+ },
+ {
+  "slug": "meso-sluzbene-brojke",
+  "title": "Gotovo svaki drugi odrezak svinjetine nije naš: što kažu službene brojke o mesu? 🐖🐄",
+  "desc": "Nakon mlijeka i žitarica pogledali smo i službene podatke Ministarstva poljoprivrede o stoci i mesu. Ova slika možda je i najteža od sve tri.",
+  "cat": "Tržište i brojke",
+  "date": "prosinac 2026."
+ },
+ {
+  "slug": "zitarice-sluzbene-brojke",
+  "title": "Pšenica jeftinija, soja skuplja, a brašno uvozimo: što kažu službene brojke o žitaricama? 🌾",
+  "desc": "Nakon mlijeka pogledali smo i službene podatke Ministarstva poljoprivrede o žitaricama i uljaricama. Kod mlijeka smo veliki uvoznici, a kod žitarica je priča…",
+  "cat": "Tržište i brojke",
+  "date": "prosinac 2026."
+ },
+ {
+  "slug": "slovenci-su-nam-se-javili",
+  "title": "Slovenci su nam se javili: „Kod nas je mlijeko jeftinije nego kod vas“",
+  "desc": "„Svi smo u istoj grupi. Kod vas je 49 centi po litri, a kod nas je sad bilo plaćeno 43 centa. Prošlih mjeseci bilo je i 39.“",
+  "cat": "Mljekarstvo",
+  "date": "prosinac 2026."
+ },
+ {
+  "slug": "mlijeko-sluzbene-brojke",
+  "title": "Mađarsko i slovensko mlijeko na našim policama: što kažu službene brojke? 🥛",
+  "desc": "Ovih dana kruži vijest da smo uvezli 120 milijuna litara mlijeka iz Mađarske i Slovenije. Pogledali smo službene podatke Ministarstva poljoprivrede. Evo što …",
+  "cat": "Tržište i brojke",
+  "date": "prosinac 2026."
+ },
+ {
+  "slug": "tko-zapravo-vozi-traktor",
+  "title": "Stjepan, Luka i Nikolina: tko zapravo vozi traktor?",
+  "desc": "„Ja vozim traktor, a ne traktor mene. Kad počnem gledati u ekran umjesto u polje, onda mogu ići u penziju.“",
+  "cat": "Tehnologija",
+  "date": "prosinac 2026."
+ },
+ {
+  "slug": "od-pluga-do-izravne-sjetve",
+  "title": "Tomislav i Slavko, 2. dio: od pluga do izravne sjetve",
+  "desc": "„Ako u jesen podriješ i čekaš proljeće, to nije konzervacijska obrada. To je samo oranje bez pluga.“",
+  "cat": "Obrada tla",
+  "date": "prosinac 2026."
+ },
+ {
+  "slug": "tomislav-i-slavko-vasi-komentari",
+  "title": "Tomislav i Slavko pročitali su vaše komentare: plug, gruber ili oboje?",
+  "desc": "„Pozvali smo vas da napišete što radite i zašto. Mislili smo da ćemo dobiti dva tabora. Dobili smo pedesetak ljudi koji svoju zemlju poznaju bolje od bilo ko…",
+  "cat": "Obrada tla",
+  "date": "studeni 2026."
+ },
+ {
+  "slug": "tomislav-i-slavko-plug-ili-gruber",
+  "title": "Tomislav i Slavko, 1. dio: plug ili gruber?",
+  "desc": "„Hoćeš reći da su moj otac i djed bili budale što su orali? Nas nisu prehranili nikakvi gruberi, nego plugovi!“",
+  "cat": "Obrada tla",
+  "date": "studeni 2026."
+ },
+ {
+  "slug": "bez-poticaja-najgore-bi-prosli-potrosaci",
+  "title": "„Bez poticaja najgore bi prošli krajnji potrošači. Mljekarstvo bi bilo gotovo za godinu dana.“",
+  "desc": "„Mislila sam da će svi seljaci braniti poticaje. A onda sam pročitala komentare. Neki ih brane, neki bi ih ukinuli, a neki kažu da ih dijelimo naopako. I naj…",
+  "cat": "Poticaji",
+  "date": "studeni 2026."
+ },
+ {
+  "slug": "ivana-ana-i-mato",
+  "title": "Ivana, Ana i Mato: kome zapravo idu poticaji?",
+  "desc": "„Zašto bi moji porezi išli seljacima? Ja nemam poticaj za svoj posao. Neka rade kao i svi mi i neka zarade na tržištu.“",
+  "cat": "Poticaji",
+  "date": "studeni 2026."
+ },
+ {
+  "slug": "je-li-hrvoje-sam-kriv",
+  "title": "Je li Hrvoje sam kriv? Jedan pratitelj misli da jest",
+  "desc": "Ispod priče o Hrvoju stigao je komentar koji ne možemo preskočiti. Napisao ga je jedan naš pratitelj. Prenosimo ga u cijelosti, uz ispravke pravopisa, pa pro…",
+  "cat": "Divljač",
+  "date": "studeni 2026."
+ },
+ {
+  "slug": "hrvoje-nije-jedini",
+  "title": "Hrvoje je pročitao sve vaše komentare i shvatio da nije jedini koji ima problem s divljači",
+  "desc": "„Mislio sam da sam jedini. A onda sam pročitao komentare. Netko je ove godine izgubio 15.000 eura. Netko svako jutro skuplja stupiće po šumi. Netko već dva m…",
+  "cat": "Divljač",
+  "date": "studeni 2026."
+ },
+ {
+  "slug": "hrvoje-i-150-parcela",
+  "title": "Hrvoje i 150 parcela: tko plaća kad divljač pojede kukuruz?",
+  "desc": "„Da ja uđem doktoru u ordinaciju i sve porazbijam, ili frizerki u salon, ili mehaničaru u radionu, što bi se dogodilo? Policija, sud, naknada štete. Nitko ne…",
+  "cat": "Divljač",
+  "date": "studeni 2026."
+ },
+ {
+  "slug": "marko-i-5-rali",
+  "title": "Marko i 5 rali: može li mladi čovjek danas u Hrvatskoj krenuti od nule s mliječnim kravama?",
+  "desc": "Upoznajte Marka. Ima 27 godina i živi u selu kraj Bjelovara. Roditelji su mu ostavili kuću i 5 rali zemlje. Djed je nekad držao tri krave, a staja se odavno …",
+  "cat": "Mljekarstvo",
+  "date": "studeni 2026."
+ }
+]
